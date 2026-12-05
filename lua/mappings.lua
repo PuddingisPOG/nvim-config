@@ -85,6 +85,10 @@ map("n", "<leader>fg", function()
   Snacks.picker.git_files()
 end, { desc = "Find Git files" })
 
+map("n", "<leader>fh", function()
+  Snacks.picker.help()
+end, { desc = "Find Help pages" })
+
 map("n", "<leader>sg", function()
   Snacks.picker.grep()
 end, { desc = "Grep" })
