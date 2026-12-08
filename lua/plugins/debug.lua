@@ -1,4 +1,5 @@
-local cppdbg = require("config.cppdbg")
+local cppdbg = require "config.cppdbg"
+local dapuiconf = require "config.dapui"
 return {
   {
     "rcarriga/nvim-dap-ui",
@@ -8,8 +9,8 @@ return {
       "nvim-neotest/nvim-nio",
     },
     config = function()
-      require("dapui").setup()
-      local dap, dapui = require("dap"), require("dapui")
+      require("dapui").setup(dapuiconf)
+      local dap, dapui = require "dap", require "dapui"
       dap.listeners.before.attach.dapui_config = function()
         dapui.open()
       end
@@ -22,6 +23,10 @@ return {
       dap.listeners.before.event_exited.dapui_config = function()
         dapui.close()
       end
+
+      require("lazydev").setup {
+        library = { "nvim-dap-ui" },
+      }
     end,
   },
   {
@@ -43,7 +48,7 @@ return {
         cppdbg = function(config)
           config.configurations = cppdbg
           require("mason-nvim-dap").default_setup(config)
-          local dap = require("dap")
+          local dap = require "dap"
           dap.configurations.cpp = cppdbg
           dap.configurations.c = cppdbg
         end,
