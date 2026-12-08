@@ -27,8 +27,6 @@ map("n", "<leader>ds", vim.diagnostic.setloclist, { desc = "LSP diagnostic locli
 
 -- Buffer Naviagtion
 
-map("n", "<leader>n", "<cmd> bnext <CR>", { desc = "tab goto next" })
-map("n", "<leader>p", "<cmd> bprev <CR>", { desc = "tab goto prev" })
 map("n", "<leader>x", "<cmd> bdelete <CR>", { desc = "buffer close" })
 map("n", "<leader>b", "<cmd> enew <CR>", { desc = "buffer close" })
 
