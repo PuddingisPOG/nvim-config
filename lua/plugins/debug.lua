@@ -2,6 +2,17 @@ local cppdbg = require "config.cppdbg"
 local dapuiconf = require "config.dapui"
 return {
   {
+    "theHamsta/nvim-dap-virtual-text",
+    ft = { "cpp", "py" },
+    dependencies = {
+      "mfussenegger/nvim-dap",
+      "nvim-treesitter/nvim-treesitter",
+    },
+    config = function()
+      require("nvim-dap-virtual-text").setup()
+    end,
+  },
+  {
     "rcarriga/nvim-dap-ui",
     ft = { "cpp", "py" },
     dependencies = {
