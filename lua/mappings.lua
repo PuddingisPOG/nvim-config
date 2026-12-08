@@ -23,7 +23,7 @@ map({ "n", "x" }, "<leader>fm", function()
 end, { desc = "general format file" })
 
 -- global lsp mappings
-map("n", "<leader>ds", vim.diagnostic.setloclist, { desc = "LSP diagnostic loclist" })
+-- map("n", "<leader>ds", vim.diagnostic.setloclist, { desc = "LSP diagnostic loclist" })
 
 -- Buffer Naviagtion
 
@@ -37,87 +37,69 @@ map("v", "<leader>/", "gc", { desc = "toggle comment", remap = true })
 -- Oil
 map("n", "<leader>e", "<cmd>Oil<CR>", { desc = "nvimtree focus window" })
 
--- telescope
--- map("n", "<leader>fw", "<cmd>Telescope live_grep<CR>", { desc = "telescope live grep" })
--- map("n", "<leader>fb", "<cmd>Telescope buffers<CR>", { desc = "telescope find buffers" })
--- map("n", "<leader>fh", "<cmd>Telescope help_tags<CR>", { desc = "telescope help page" })
--- map("n", "<leader>ma", "<cmd>Telescope marks<CR>", { desc = "telescope find marks" })
--- map("n", "<leader>fo", "<cmd>Telescope oldfiles<CR>", { desc = "telescope find oldfiles" })
--- map("n", "<leader>fz", "<cmd>Telescope current_buffer_fuzzy_find<CR>", { desc = "telescope find in current buffer" })
--- map("n", "<leader>cm", "<cmd>Telescope git_commits<CR>", { desc = "telescope git commits" })
--- map("n", "<leader>gt", "<cmd>Telescope git_status<CR>", { desc = "telescope git status" })
--- map("n", "<leader>ff", "<cmd>Telescope find_files<cr>", { desc = "telescope find files" })
-
--- map(
---   "n",
---   "<leader>fa",
---   "<cmd>Telescope find_files follow=true no_ignore=true hidden=true<CR>",
---   { desc = "telescope find all files" }
--- )
---
--- map("n", "z=", "<cmd> Telescope spell_suggest <CR>", { desc = "Spelling suggestions" })
-
 -- Snacks.pickers
 
-map("n", "<leader>ff", function()
-  Snacks.picker.files()
-end, { desc = "Find Config files" })
+-- map("n", "<leader>ff", function()
+--   Snacks.picker.files()
+-- end, { desc = "Find Config files" })
+--
+-- map("n", "<leader>fb", function()
+--   Snacks.picker.buffers()
+-- end, { desc = "Find Buffers" })
+--
+-- map("n", "<leader>fc", function()
+--   Snacks.picker.files { cwd = vim.fn.stdpath "config" }
+-- end, { desc = "Find files" })
+--
+-- map("n", "<leader>fa", function()
+--   Snacks.picker.files { hidden = true }
+-- end, { desc = "Find ALL files" })
+--
+-- map("n", "<leader>fr", function()
+--   Snacks.picker.recent()
+-- end, { desc = "Find Recent" })
+--
+-- map("n", "<leader>fg", function()
+--   Snacks.picker.git_files()
+-- end, { desc = "Find Git files" })
+--
+-- map("n", "<leader>fh", function()
+--   Snacks.picker.help()
+-- end, { desc = "Find Help pages" })
 
-map("n", "<leader>fb", function()
-  Snacks.picker.buffers()
-end, { desc = "Find Buffers" })
+-- map("n", "<leader>sg", function()
+--   Snacks.picker.grep()
+-- end, { desc = "Grep" })
+--
+-- map("n", "<leader>sb", function()
+--   Snacks.picker.lines()
+-- end, { desc = "Grep Buffer Lines" })
+--
+-- map("n", "<leader>sm", function()
+--   Snacks.picker.marks()
+-- end, { desc = "Search Marks" })
+--
+-- map("n", "<leader>sq", function()
+--   Snacks.picker.qflist()
+-- end, { desc = "Quickfix List" })
+--
+-- map("n", "<leader>sh", function()
+--   Snacks.picker.help()
+-- end, { desc = "Help Pages" })
+--
+-- map("n", "th", function()
+--   Snacks.picker.colorschemes()
+-- end, { desc = "Colorschemes" })
 
-map("n", "<leader>fc", function()
-  Snacks.picker.files { cwd = vim.fn.stdpath "config" }
-end, { desc = "Find files" })
-
-map("n", "<leader>fa", function()
-  Snacks.picker.files { hidden = true }
-end, { desc = "Find ALL files" })
-
-map("n", "<leader>fr", function()
-  Snacks.picker.recent()
-end, { desc = "Find Recent" })
-
-map("n", "<leader>fg", function()
-  Snacks.picker.git_files()
-end, { desc = "Find Git files" })
-
-map("n", "<leader>fh", function()
-  Snacks.picker.help()
-end, { desc = "Find Help pages" })
-
-map("n", "<leader>sg", function()
-  Snacks.picker.grep()
-end, { desc = "Grep" })
-
-map("n", "<leader>sb", function()
-  Snacks.picker.lines()
-end, { desc = "Grep Buffer Lines" })
-
-map("n", "<leader>sm", function()
-  Snacks.picker.marks()
-end, { desc = "Search Marks" })
-
-map("n", "<leader>sh", function()
-  Snacks.picker.help()
-end, { desc = "Help Pages" })
-
-map("n", "th", function()
-  Snacks.picker.colorschemes()
-end, { desc = "Colorschemes" })
-
-map("n", "z=", function()
-  Snacks.picker.spelling {
-    layout = { preset = "select" },
-  }
-end, { desc = "Spelling suggestions" })
+-- map("n", "z=", function()
+--   Snacks.picker.spelling {
+--     layout = { preset = "select" },
+--   }
+-- end, { desc = "Spelling suggestions" })
 
 map("n", "<leader>lg", function()
   Snacks.lazygit()
 end, { desc = "Lazygit" })
-
--- map("n","<leader>ds", "<cmd> Telescope diagnostics <CR>", {desc = "LSP diagnostics list"})
 
 -- terminal
 map("t", "<C-x>", "<C-\\><C-N>", { desc = "terminal escape terminal mode" })
@@ -135,7 +117,6 @@ map({ "n", "t" }, "<A-i>", function()
     },
   })
 end, { desc = "terminal toggle floating term" })
--- map({ "n", "t" }, "<A-i>", "<cmd>FloatermToggle<CR>", { desc = "terminal toggle floating term" })
 
 -- whichkey
 map("n", "<leader>wK", "<cmd>WhichKey <CR>", { desc = "whichkey all keymaps" })
