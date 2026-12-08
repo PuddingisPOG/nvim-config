@@ -23,6 +23,13 @@ return {
   },
 
   keys = {
+    {
+      "<leader>n",
+      function()
+        Snacks.picker.notifications()
+      end,
+      desc = "Notification History",
+    },
     -- find
     {
       "<leader>fb",
@@ -339,7 +346,7 @@ return {
       desc = "Goto Declaration",
     },
     {
-      "gr",
+      "gR",
       function()
         Snacks.picker.lsp_references()
       end,
