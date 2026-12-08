@@ -1,5 +1,16 @@
-local cppdbg = require("config.cppdbg")
+local cppdbg = require "config.cppdbg"
 return {
+  {
+    "theHamsta/nvim-dap-virtual-text",
+    ft = { "cpp", "py" },
+    dependencies = {
+      "mfussenegger/nvim-dap",
+      "nvim-treesitter/nvim-treesitter",
+    },
+    config = function()
+      require("nvim-dap-virtual-text").setup()
+    end,
+  },
   {
     "rcarriga/nvim-dap-ui",
     ft = { "cpp", "py" },
@@ -9,7 +20,7 @@ return {
     },
     config = function()
       require("dapui").setup()
-      local dap, dapui = require("dap"), require("dapui")
+      local dap, dapui = require "dap", require "dapui"
       dap.listeners.before.attach.dapui_config = function()
         dapui.open()
       end
@@ -43,7 +54,7 @@ return {
         cppdbg = function(config)
           config.configurations = cppdbg
           require("mason-nvim-dap").default_setup(config)
-          local dap = require("dap")
+          local dap = require "dap"
           dap.configurations.cpp = cppdbg
           dap.configurations.c = cppdbg
         end,
