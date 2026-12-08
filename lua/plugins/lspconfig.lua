@@ -2,7 +2,7 @@ return {
   "neovim/nvim-lspconfig",
   event = { "BufReadPre", "BufNewFile" },
   config = function()
-    local servers = { "clangd", "pyright", "tinymist", "harper_ls", "css", "html", "lua_ls" }
+    local servers = { "clangd", "pyright", "tinymist", "harper_ls", "css", "html", "lua_ls", "obsidian-ls" }
     vim.lsp.config("tinymist", {
       settings = {
         preview = {

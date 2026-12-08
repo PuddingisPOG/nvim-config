@@ -163,3 +163,7 @@ map("n", "<leader>e", "<cmd> Oil <CR>", { desc = "Opens Oil" })
 map("n", "<leader>hs", "<cmd> LivePreview start <CR>", { desc = "Html start preview" })
 map("n", "<leader>ht", "<cmd> LivePreview close <CR>", { desc = "Html stop preview" })
 map("n", "<leader>hp", "<cmd> LivePreview pick <CR>", { desc = "Html pick preview" })
+
+--Obisidian
+
+map("n", "<leader>o", "<cmd> Obsidian <CR>", { desc = "Opens Obsidian Options" })

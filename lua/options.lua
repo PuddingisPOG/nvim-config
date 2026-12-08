@@ -39,7 +39,7 @@ o.updatetime = 250
 
 -- go to previous/next line with h,l,left arrow and right arrow
 -- when cursor reaches end/beginning of line
-opt.whichwrap:append("<>[]hl")
+opt.whichwrap:append "<>[]hl"
 
 -- Spelling
 o.spell = true
@@ -48,3 +48,6 @@ o.spell = true
 
 o.wrap = true
 o.linebreak = true
+
+--Obsidian
+o.conceallevel = 2
