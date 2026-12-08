@@ -28,7 +28,7 @@ map("n", "<leader>ds", vim.diagnostic.setloclist, { desc = "LSP diagnostic locli
 -- Buffer Naviagtion
 
 map("n", "<leader>x", "<cmd> bdelete <CR>", { desc = "buffer close" })
-map("n", "<leader>b", "<cmd> enew <CR>", { desc = "buffer close" })
+map("n", "<leader>b", "<cmd> enew <CR>", { desc = "buffer open new" })
 
 -- Comment
 map("n", "<leader>/", "gcc", { desc = "toggle comment", remap = true })
