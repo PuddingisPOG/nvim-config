@@ -153,6 +153,10 @@ end, { desc = "whichkey query lookup" })
 -- map("n", "n", "nzzzv")
 -- map("n", "N", "nzzzv")
 
+-- Building
+--
+map("n", "<leader>c", "<cmd> make <CR>", { desc = "Builds the current file" })
+
 -- Debugger
 map("n", "<leader>db", "<cmd> DapToggleBreakpoint <CR>", { desc = "Debugger add a breakpoint to currect line" })
 map("n", "<leader>dr", "<cmd> DapContinue <CR>", { desc = "Debugger stars or continues the debugger" })
