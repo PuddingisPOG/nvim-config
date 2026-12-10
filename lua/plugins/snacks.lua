@@ -46,6 +46,13 @@ return {
       desc = "Find Config File",
     },
     {
+      "<leader>fo",
+      function()
+        Snacks.picker.files { cwd = "~/Documents/ObsidianVault/" }
+      end,
+      desc = "Find Vault Files",
+    },
+    {
       "<leader>ff",
       function()
         Snacks.picker.files()

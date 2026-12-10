@@ -167,3 +167,30 @@ map("n", "<leader>hp", "<cmd> LivePreview pick <CR>", { desc = "Html pick previe
 --Obisidian
 
 map("n", "<leader>o", "<cmd> Obsidian <CR>", { desc = "Opens Obsidian Options" })
+
+map("n", "<leader>fn", function()
+  require("obsidian.note").create {
+    vim.ui.input({ prompt = "Fleeting note: " }, function(input)
+      if not input or vim.trim(input) == "" then
+        return
+      end
+
+      local builtin = require "obsidian.builtin"
+      local Note = require "obsidian.note"
+
+      local dir = "fleeting"
+
+      local note = Note.create {
+        id = builtin.title_id(input, dir),
+        title = input,
+        aliases = { input },
+        template = "fleeting.md",
+        dir = dir,
+        scope = "fleeting", -- lets you hook into callbacks.create_note later if needed
+      }
+
+      note:write()
+      note:open()
+    end),
+  }
+end, { desc = "Create new Fleeting Note" })
